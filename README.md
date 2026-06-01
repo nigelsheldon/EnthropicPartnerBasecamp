@@ -1,0 +1,2 @@
+# EnthropicPartnerBasecamp
+Claude training
